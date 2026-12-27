@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BizSheet Quote Calculator Lite — Free WordPress Plugin Docs</title>
+<meta name="description" content="Free lite WordPress quote calculator: shortcode, settings, live estimate for up to 8 services, and honest limitations. Full version $39/year.">
+<link rel="stylesheet" href="style.css">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;color:#1f2937;max-width:860px;margin:0 auto;padding:24px}h1,h2{color:#0f2a43}code,pre{background:#f3f4f6;border-radius:6px}code{padding:2px 6px}pre{padding:14px;overflow:auto}.btn{display:inline-block;background:#0e7c7b;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;margin:6px 8px 6px 0}.btn.alt{background:#0f2a43}table{border-collapse:collapse;width:100%}th,td{border:1px solid #e5e7eb;padding:8px;text-align:left}.note{background:#fff7ed;border:1px solid #fed7aa;padding:14px;border-radius:8px}</style>
+</head>
+<body>
+<p><a href="index.html">&larr; BizSheet Templates</a></p>
+<h1>BizSheet Quote Calculator Lite</h1>
+<p><strong>Free lite version.</strong> Add a live estimate calculator to any WordPress page or post with a shortcode. Visitors enter quantities for up to <strong>8 services</strong> and see the estimated total update instantly — no page reload.</p>
+<p><a class="btn" href="bizsheet-quote-calculator-lite.zip" download>Download free lite (.zip)</a> <a class="btn alt" href="https://checkout.freemius.com/mode/dialog/plugin/50266/plan/89063/">Get the full version — $39/year</a></p>
+<h2>Install</h2>
+<ol><li>Download <code>bizsheet-quote-calculator-lite.zip</code> above.</li><li>In WordPress admin, go to <strong>Plugins &rarr; Add New &rarr; Upload Plugin</strong>, choose the zip, install, and activate.</li><li>Open the plugin settings to set your title, services, currency, base fee, tax, minimum total, button, and colour.</li><li>Add the shortcode below to any page or post.</li></ol>
+<h2>Shortcode</h2>
+<pre>[bsx_quote_calculator]</pre>
+<p>Optional attributes override the saved settings for that one calculator:</p>
+<table><tr><th>Attribute</th><th>What it sets</th><th>Example</th></tr>
+<tr><td><code>currency</code></td><td>Currency symbol/code shown</td><td><code>currency="$"</code></td></tr>
+<tr><td><code>tax_rate</code></td><td>Tax percentage</td><td><code>tax_rate="10"</code></td></tr>
+<tr><td><code>base_fee</code></td><td>Fixed base fee added to the estimate</td><td><code>base_fee="50"</code></td></tr>
+<tr><td><code>button_text</code></td><td>Call-to-action button label</td><td><code>button_text="Request this quote"</code></td></tr>
+<tr><td><code>button_link</code></td><td>Where the button links (e.g. your contact page)</td><td><code>button_link="/contact/"</code></td></tr></table>
+<pre>[bsx_quote_calculator currency="$" tax_rate="10" base_fee="50" button_text="Request this quote" button_link="/contact/"]</pre>
+<h2>Settings</h2>
+<ul><li><strong>Title</strong> shown above the calculator.</li>
+<li><strong>Services</strong> — one per line in the format <code>Name|price|unit</code>, for example <code>Deep clean|120|per visit</code>. Only the <strong>first 8 services</strong> are used in Lite.</li>
+<li><strong>Currency</strong>, <strong>base fee</strong>, <strong>tax %</strong>, and <strong>minimum total</strong>.</li>
+<li><strong>Button</strong> text and link, and the accent <strong>colour</strong>.</li></ul>
+<h2>How the estimate is calculated</h2>
+<ul><li>Each quantity can be from 0 to 9,999.</li>
+<li>Subtotal = sum of (quantity &times; service price), plus the base fee.</li>
+<li>Tax is calculated on subtotal + base fee.</li>
+<li>The minimum total applies once, and only when the subtotal is greater than 0.</li>
+<li>An empty calculator (all quantities 0) shows 0.</li></ul>
+<h2>Limitations of Lite — please read</h2>
+<div class="note"><ul>
+<li>Maximum <strong>8 services</strong>.</li>
+<li><strong>No entries are saved</strong> — there is no submissions log.</li>
+<li><strong>No email notifications</strong> and no lead capture.</li>
+<li><strong>No CSV export.</strong></li>
+<li><strong>No payments and no booking</strong> — the button simply links where you point it.</li>
+<li>Service prices are <strong>public</strong> on the page, as visitors need them to see a live estimate.</li>
+<li>The result is an <strong>estimate, not a binding quote</strong>.</li>
+<li>Not yet tested on a live WordPress site — it passed static and harness QC. Please verify on a staging site before using it in production.</li>
+</ul></div>
+<h2>Need entries, email, CSV, or payments?</h2>
+<p>The full <strong>BizSheet Quote Calculator</strong> adds the features Lite leaves out. It is <strong>$39/year</strong>, with a 14-day refund policy. Affiliates earn 40%.</p>
+<p><a class="btn alt" href="https://checkout.freemius.com/mode/dialog/plugin/50266/plan/89063/">Buy the full version — $39/year</a></p>
+<p><a href="index.html">Back to BizSheet Templates</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="refund.html">Refund policy</a></p>
+</body>
+</html>
