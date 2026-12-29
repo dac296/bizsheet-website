@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BizSheet Quote Calculator — Documentation</title>
+<meta name="description" content="Set up the free BizSheet Quote Calculator for WordPress: unlimited services, live totals, base fee, tax and minimum total with one shortcode.">
+<link rel="canonical" href="https://dac296.github.io/bizsheet-website/quote-calculator.html">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><nav><a class="brand" href="index.html">BizSheet Templates</a><a href="index.html">Products</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refund &amp; cancellation</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<h1>BizSheet Quote Calculator</h1>
+<p class="lead">Let visitors price a job on your own page: pick quantities, see the subtotal, base fee, tax and total update live, then copy the summary. The free plugin has no limit on the number of services and no locked or time-limited features.</p>
+
+<h2>Install and set up</h2>
+<ol>
+<li>Upload the plugin zip via <strong>Plugins &gt; Add New &gt; Upload Plugin</strong> and activate it. Requires WordPress 6.0+ and PHP 7.4+.</li>
+<li>Open <strong>Settings &gt; BizSheet Quote Calculator</strong> and list your services, one per line, in the format <code>Name | price | unit</code> — for example <code>Deep clean | 120 | visit</code>.</li>
+<li>Set the currency symbol or 3-letter code, base fee, tax %, minimum total, button text/link and colour.</li>
+<li>Put the shortcode <code>[bsx_quote_calculator]</code> on any page. Optional attributes: <code>currency</code>, <code>tax_rate</code>, <code>base_fee</code>, <code>button_text</code>, <code>button_link</code>. More than one calculator can sit on the same page; each keeps its own quantities and totals.</li>
+</ol>
+
+<h2>How the maths works</h2>
+<ul>
+<li>Quantity per service is a whole number (decimals round down), clamped to 0–999. Unit price is clamped to 0–1,000,000.</li>
+<li>Subtotal is the sum of quantity × unit price. The base fee is added once, and tax is charged on subtotal plus base fee — only when at least one service is picked. With nothing picked, base fee, tax and total are all 0.</li>
+<li>After tax, a total below your minimum total is raised to that minimum.</li>
+<li>Money is formatted for your site locale. A 3-letter currency code (for example USD, case-insensitive) uses locale currency formatting, so USD shows as $0.00 rather than USD0.00.</li>
+<li>Service lines that do not match the <code>Name | price | unit</code> format, or have a price of zero or less, are skipped on the front end and reported on the plugin settings screen.</li>
+</ul>
+
+<h2>What it does not do</h2>
+<p>The free plugin collects no entries, sends no email, makes no external requests and loads no tracking. Prices are public in the page source and the result is an estimate, not a binding quote. JavaScript is needed to update totals; without it, service prices and the contact button still show with an explanatory note. If no services are configured, visitors see a short unavailable notice.</p>
+<p>An optional paid add-on (a separate plugin, not required) adds a lead form under the calculator, saved entries, email notifications, CSV export and PayPal deposit payments.</p>
+
+<h2>Testing status</h2>
+<p>Version 1.1.0 was tested on a local WordPress 7.2 install (PHP 8.3, SQLite database): activation, settings save, settings-screen notices for malformed and zero-price lines, 25 services rendering in full, two calculators on one page, live totals, stepper and copy summary, and uninstall removing the settings option. It has not been tested on a public production site or with every theme, so verify on your own staging first.</p>
+
+<h2>Support</h2>
+<p>Questions or a bug: <a href="contact.html">contact BizSheet Templates</a>. Tell us what you clicked, what happened and what you expected; screenshots help. The plugin is licensed GPLv2 or later.</p>
+</main>
+<footer><div>BizSheet Templates · <a href="index.html">Products</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="refund.html">Refund &amp; cancellation</a> · <a href="contact.html">Contact</a></div></footer>
+</body></html>
